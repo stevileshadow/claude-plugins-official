@@ -367,7 +367,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/box/box-for-ai.git",
-        "sha": "0fb23244e3c35cd562206c80eff1e22c456046ea"
+        "path": ".",
+        "sha": "16f1a0427710b0812519ea634cd5ce6830bde8fc"
       },
       "homepage": "https://github.com/box/box-for-ai"
     },
