@@ -182,7 +182,7 @@
         "url": "https://github.com/AltimateAI/altimate-claude-plugin.git",
         "path": "plugins/altimate-code",
         "ref": "main",
-        "sha": "b7c8f68b3dfd303ab3ccf2f43934098811dfe2aa"
+        "sha": "c5de8919be60035bd4d71f4faf33d089392f9d37"
       },
       "homepage": "https://www.altimate.ai"
     },
